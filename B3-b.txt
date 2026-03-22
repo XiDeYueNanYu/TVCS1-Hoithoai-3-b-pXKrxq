@@ -1,0 +1,22 @@
+B3-b
+1:
+Anbe: Xin lỗi. Bà là người nước nào?
+Cathy: Tôi là người Mỹ. Ông là người Anh phải không?
+Anbe: Không. Tôi không phải là người Anh. Tôi là người Pháp.
+Cathy: Ông làm gì ạ?
+Anbe: Tôi là bác sĩ. Còn bà?
+Cathy: Tôi là thư ký.
+2:
+Mary: Chào anh. Tôi là Mary.
+Bell: Chào chị. Tôi là Bell. Chị là người Úc phải không?
+Mary: Vâng, tôi là người Úc. Còn anh?
+Bell: Tôi cũng là người Úc.
+Mary: A, chúng ta đều là người Úc.
+Bell: Thế còn kia là... ?
+Mary: A, đó là chị Kyoko và anh Nishi.
+Bell: Chị ấy làm gì?
+Mary: Chị ấy là y tá.
+Bell: Còn anh ấy?
+Mary: Anh ấy là giám đốc.
+Bell: Họ là người Nhật phải không?
+Mary: Vâng. Họ đều là người Nhật.
